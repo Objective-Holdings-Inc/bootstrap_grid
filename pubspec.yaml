@@ -1,7 +1,9 @@
 name: bootstrap_grid
 description: Bootstrap Grid Implementation
 version: 1.0.6
-homepage: https://github.com/4D-Technologies/bootstrap_grid
+homepage: https://github.com/Objective-Holdings-Inc/bootstrap_grid
+repository: https://github.com/Objective-Holdings-Inc/bootstrap_grid
+issue_tracker: https://github.com/Objective-Holdings-Inc/bootstrap_grid/issues
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
